@@ -3,3 +3,11 @@ t,v=map(int,input("nhap diem toan va van").split())
 dtb=(t+v)/2
 a=int(input("nhap diem anh"))
 dtb2=(t+v+a)/2
+if dtb2>=9:
+    print("gioi")
+elif 7<=dtb2<8:
+    print("kha")
+elif 5<=dtb2<7:
+    print("trung binh")
+else:
+    print("yeu")
